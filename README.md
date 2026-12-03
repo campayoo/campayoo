@@ -2,7 +2,7 @@
 
 <img src="assets/banner-v4.svg" alt="Pablo Campayo Viñes · Desarrollo de aplicaciones · Sistemas y redes" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=22&duration=2800&pause=900&color=FF6A1A&center=true&vCenter=true&width=760&lines=Estudiante+de+DAM+en+el+IES+Abastos;T%C3%A9cnico+en+Sistemas+y+Redes;Java%2C+JavaScript+y+Node.js;Me+gusta+saber+c%C3%B3mo+funcionan+las+cosas" alt="Estudiante de DAM · Técnico en Sistemas y Redes · Java, JavaScript y Node.js"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=22&duration=2800&pause=900&color=FF6A1A&center=true&vCenter=true&width=760&lines=Estudiante+de+DAM+en+el+IES+Abastos;T%C3%A9cnico+en+Sistemas+y+Redes;Java%2C+Kotlin+y+SQL;Busco+pr%C3%A1cticas+de+marzo+a+mayo+de+2027" alt="Estudiante de DAM · Técnico en Sistemas y Redes · Java, Kotlin y SQL · Busco prácticas de marzo a mayo de 2027"/></a>
 
 <a href="https://campayoo.github.io"><img src="https://img.shields.io/badge/Mi_web-campayoo.github.io-ff8c2a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Mi web"/></a>
 <a href="https://github.com/campayoo?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-3b2412?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/></a>
@@ -10,15 +10,17 @@
 
 <br/><br/>
 
-<img src="assets/facts-v3.svg" alt="DAM + SMR · Experiencia en Atenas · Inglés B2 · CCNA 1" width="100%"/>
+<img src="assets/facts-v4.svg" alt="DAM + SMR · 11 proyectos · Inglés B2 · CCNA 1" width="100%"/>
 
 </div>
 
 ## 🧑‍💻 Sobre mí
 
-Soy **Pablo**, de Torrent (Valencia). Empecé montando y reparando ordenadores en el ciclo de **Sistemas Microinformáticos y Redes**, y ahora estudio **Desarrollo de Aplicaciones Multiplataforma** en el IES Abastos. En clase programo sobre todo en Java; por mi cuenta, en JavaScript y Node.js.
+Soy **Pablo**, de Torrent (Valencia). Empecé montando y reparando ordenadores en el ciclo de **Sistemas Microinformáticos y Redes**, y ahora estudio **Desarrollo de Aplicaciones Multiplataforma** en el IES Abastos. En clase programo sobre todo en Java y ahora estoy aprendiendo Kotlin y Android; por mi cuenta hago juegos en 3D y apps web.
 
 Me gusta entender cómo funcionan las cosas por dentro, ya sea una red, una base de datos o el servidor de un juego.
+
+👉 **Mi portfolio, con todos los proyectos y mi CV: [campayoo.github.io](https://campayoo.github.io)** · Busco prácticas de **marzo a mayo de 2027**.
 
 ---
 
@@ -32,14 +34,16 @@ Me gusta entender cómo funcionan las cosas por dentro, ya sea una red, una base
 
 <div align="center">
 
+<a href="https://campayoo.github.io/RummiKaos/"><img src="assets/p-rummikaos-v4.svg" alt="RummiKaos: Rummikub en 3D y en primera persona con trampas, partidas online, 16 minijuegos y 50 personajes" width="99%"/></a>
+
 <a href="https://campayoo.github.io/EBAUTrainer/"><img src="assets/p-pauta-v3.svg" alt="Pauta (EBAU Trainer): profesor virtual para preparar la PAU, con planning adaptable, 133 clases y calculadora científica" width="99%"/></a>
 
-<a href="https://github.com/campayoo/EggWars"><img src="assets/p-eggwars-v3.svg" alt="EGG WARS: shooter 3D de huevos, se descarga y se juega en local" width="49%"/></a>
+<a href="https://split-wallet-ten.vercel.app"><img src="assets/p-splitwallet-v4.svg" alt="SplitWallet: app de gastos personales y de viaje que se instala en el móvil" width="49%"/></a>
 <a href="https://github.com/campayoo/ProyectoChampions"><img src="assets/p-champions-v3.svg" alt="Champions Elite: simulador de la Champions League en Java" width="49%"/></a>
 <a href="https://github.com/campayoo/ProyectoIntermodular"><img src="assets/p-worldgames-v3.svg" alt="WORLDGAMES · ODS Hub: minijuegos web sobre los ODS" width="49%"/></a>
 <a href="https://github.com/campayoo/JuegoDelTesoro"><img src="assets/p-consola-v3.svg" alt="Juegos de consola en Java" width="49%"/></a>
 
-<sub>Pauta: <a href="https://campayoo.github.io/EBAUTrainer/">web del proyecto</a> · <a href="https://campayoo.github.io/EBAUTrainer/app/">probar la app</a> · <a href="https://github.com/campayoo/EBAUTrainer">código</a> &nbsp;|&nbsp; EGG WARS: <a href="https://github.com/campayoo/EggWars">descargar</a> · <a href="https://campayoo.github.io/EggWars/">guía del juego</a> &nbsp;|&nbsp; Consola: <a href="https://github.com/campayoo/JuegoDelTesoro">Juego del Tesoro</a> · <a href="https://github.com/campayoo/AhorcadoJugadores">Ahorcado</a> · <a href="https://github.com/campayoo/ArbolNavidad">Árbol de Navidad</a></sub>
+<sub>RummiKaos: <a href="https://campayoo.github.io/RummiKaos/">web del juego</a> &nbsp;|&nbsp; Pauta: <a href="https://campayoo.github.io/EBAUTrainer/">web del proyecto</a> · <a href="https://campayoo.github.io/EBAUTrainer/app/">probar la app</a> · <a href="https://github.com/campayoo/EBAUTrainer">código</a> &nbsp;|&nbsp; SplitWallet: <a href="https://split-wallet-ten.vercel.app">abrir la app</a> &nbsp;|&nbsp; Consola: <a href="https://github.com/campayoo/JuegoDelTesoro">Juego del Tesoro</a> · <a href="https://github.com/campayoo/AhorcadoJugadores">Ahorcado</a> · <a href="https://github.com/campayoo/ArbolNavidad">Árbol de Navidad</a><br/>Más: <a href="https://github.com/campayoo/EggWars">EGG WARS</a>, un shooter 3D de huevos para jugar en red local · <a href="https://campayoo.github.io/#proyectos">todos los proyectos en mi web</a></sub>
 
 </div>
 
@@ -49,7 +53,7 @@ Me gusta entender cómo funcionan las cosas por dentro, ya sea una red, una base
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css,nodejs,threejs,mysql,postgres,androidstudio&perline=10" alt="Java, Kotlin, JavaScript, HTML, CSS, Node.js, Three.js, MySQL, PostgreSQL, Android Studio"/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,c,mysql,postgres,androidstudio,html,css,js,threejs&perline=10" alt="Java, Kotlin, C, MySQL, PostgreSQL, Android Studio, HTML, CSS, JavaScript, Three.js"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=linux,windows,wordpress,git,github,idea,vscode&perline=10" alt="Linux, Windows, WordPress, Git, GitHub, IntelliJ IDEA, VS Code"/>
 
@@ -83,13 +87,13 @@ Me gusta entender cómo funcionan las cosas por dentro, ya sea una red, una base
 
 <br/>
 
-Hi! I'm **Pablo**, an IT student from Torrent (Valencia, Spain). I finished a vocational degree in **Microcomputer Systems and Networks** and I'm now studying **Cross-Platform Application Development**. I mostly write Java at school and JavaScript/Node.js on my own.
+Hi! I'm **Pablo**, an IT student from Torrent (Valencia, Spain). I finished a vocational degree in **Microcomputer Systems and Networks** and I'm now studying **Cross-Platform Application Development**. I mostly write Java at school and I'm now learning Kotlin and Android; on my own I build 3D games and web apps.
 
 - 💼 Web developer at **CrowdPolicy** (Athens) · ICT technician at **RS Turia** · crew trainer at **McDonald's**
-- 🧩 Projects: **Pauta**, a virtual teacher to prepare the university entrance exam (adaptive planner, 133 lessons, offline PWA), a 3D egg shooter you download and play locally, a Champions League simulator in Java and a web platform about the SDGs
+- 🧩 Projects: **RummiKaos**, first-person 3D Rummikub where you can cheat (online games, 16 minigames, 50 characters) · **Pauta**, a virtual teacher for the university entrance exam (adaptive planner, 133 lessons, offline PWA) · **SplitWallet**, an installable expense app for trips with friends · a Champions League simulator in Java
 - 🗣️ Spanish and Valencian (native) · **English B2** · French A2
 
-Open to internships, in Spain or abroad.
+Looking for an internship from **March to May 2027**, in Spain or abroad. Portfolio and CV: **[campayoo.github.io](https://campayoo.github.io)**
 
 </details>
 
